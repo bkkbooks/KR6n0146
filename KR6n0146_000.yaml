@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0146/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 一乘佛性究竟論
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X55/X55n0902.xml
+    old_id: X55n0902
+hash: sha256:d5780dda8848a43a250da54888cf7cbad42ff36c886d6ea6a29401f7f0b0c440

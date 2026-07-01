@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR6n0146/v1
+canonical_location: https://kanripo.org/bkk/KR6n0146/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 一乘佛性究竟論
+  identifiers:
+    alt_id:
+    - X55n0902
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X55/X55n0902.xml
+    old_id: X55n0902
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0146_000.yaml, hash: 'sha256:d5780dda8848a43a250da54888cf7cbad42ff36c886d6ea6a29401f7f0b0c440'}
+  - {seq: 1, filename: KR6n0146_001.yaml, hash: 'sha256:006a0666a6f6c8ec60d31ef85ff059e7e45e0fc940f7c7a1c14bde57aa9ac4e7'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6n0146_001.markers.yaml, hash: 'sha256:3657c9393cfdf4b47cd628559e8444d1c9cacc44a4b85de67982677559c315ec'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0146_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 8341
+  label: 一乘佛性究竟論第三
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0146_X_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 一乘顯密章第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0146_X_001-mulu-2
+    span:
+    - body
+    - 3996
+    - 3996
+  label: 佛性同異章第七
+  type: mulu
+  level: 1
+hash: sha256:47ce160f99f1464fd148ee676fb6fa8a1ec539e807966541c2be602cd0db5812
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
