@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6n0146/v1
 canonical_location: https://kanripo.org/bkk/KR6n0146/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 一乘佛性究竟論
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0146_000.yaml, hash: 'sha256:d5780dda8848a43a250da54888cf7cbad42ff36c886d6ea6a29401f7f0b0c440'}
-  - {seq: 1, filename: KR6n0146_001.yaml, hash: 'sha256:185b0b80184bab605585a781dfbc3002aae16608dd7036f8c6488b24d4ed15c6'}
+  - {seq: 1, filename: KR6n0146_001.yaml, hash: 'sha256:be107a10e79409cb22ba421a48111b0d683bb520cf7c8bd9ac09f71004671ac0'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6n0146_000.markers.yaml, hash: 'sha256:35f8ccb2216ea558f27b0bd51018df4c40fde87b8a8c0919be9aba7fc38d326f'}
-  - {seq: 1, role: markers, filename: assets/KR6n0146_001.markers.yaml, hash: 'sha256:81f42a04f08f8188af519f71fbc7fe8f2e6f2279d30da67745a44addad388ecf'}
+  - {seq: 1, role: markers, filename: assets/KR6n0146_001.markers.yaml, hash: 'sha256:9032dd89127e18e573d176b4da073c43de4152560e9b88807293c33bf8219bd8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -57,4 +57,7 @@ table_of_contents:
   label: 佛性同異章第七
   type: mulu
   level: 1
-hash: sha256:fe828b5e1a78ded65bf29bc40b51f4aefdbed0f2b1120d86dc307bef94239663
+hash: sha256:b9b4adbb231443a658658e90d09ff0670b8d20f70b1b3fe6b1fc52233618af8d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
